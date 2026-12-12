@@ -10,3 +10,4 @@
 4. `YMH219-SpeechApp` - Speech-to-Text ve Text-to-Speech Uygulaması
 5. `YMH219-FaceRecognition` - OpenCV Yüz Algılama ve Tanıma
 6. `YMH219-NotepadApp` - Not Defteri Uygulaması (File I/O & JSON)
+7. `YMH219-Translator` - Çok Dilli Sözlük ve Çeviri Uygulaması (API)
