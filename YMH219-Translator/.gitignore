@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+.DS_Store
+Thumbs.db
+ceviri_gecmisi.json
+appsettings.local.json
